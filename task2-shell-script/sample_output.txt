@@ -1,0 +1,29 @@
+Downloading CSV from: https://raw.githubusercontent.com/datasets/s-and-p-500-companies/refs/heads/main/data/constituents.csv
+(full run against the live CSV produces 503 rows; showing the oldest 15 and newest 10 below as a sample)
+
+BNY Mellon                               New York City, New York             1784
+State Street Corporation                 Boston, Massachusetts               1792
+Colgate-Palmolive                        New York City, New York             1806
+Hartford (The)                           Hartford, Connecticut               1810
+Bunge Global                             Chesterfield, Missouri              1818
+Consolidated Edison                      New York City, New York             1823
+KeyCorp                                  Cleveland, Ohio                     1825
+Citizens Financial Group                 Providence, Rhode Island            1828
+McKesson Corporation                     Irving, Texas                       1833
+Deere & Company                          Moline, Illinois                    1837
+Procter & Gamble                         Cincinnati, Ohio                    1837
+Berkshire Hathaway                       Omaha, Nebraska                     1839
+Stanley Black & Decker                   New Britain, Connecticut            1843
+PNC Financial Services                   Pittsburgh, Pennsylvania            1845
+Church & Dwight                          Ewing, New Jersey                   1847
+...
+Carrier Global                           Palm Beach Gardens, Florida         2020 (1915, United Technologies spinoff)
+Otis Worldwide                           Farmington, Connecticut             2020 (1853, United Technologies spinoff)
+Kenvue                                   Skillman, New Jersey                2022 (Johnson & Johnson spinoff)
+Warner Bros. Discovery                   New York City, New York             2022 (Warner Bros. 1923)
+Solventum                                Saint Paul, Minnesota               2023
+TKO Group Holdings                       New York City, New York             2023
+Veralto                                  Waltham, Massachusetts              2023
+GE Vernova                               Cambridge, Massachusetts            2024
+Paramount Skydance Corporation           Los Angeles, California             2025 (Paramount Pictures 1912)
+Qnity Electronics                        Wilmington, Delaware                2025
