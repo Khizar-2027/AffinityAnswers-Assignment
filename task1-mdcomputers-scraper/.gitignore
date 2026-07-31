@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Editors
+.vscode/
+.idea/
+
+# Scraper output (regenerated on each run; sample_products.json is committed on purpose)
+products.json
+*.log

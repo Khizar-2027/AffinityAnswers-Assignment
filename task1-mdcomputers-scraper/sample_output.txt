@@ -1,0 +1,124 @@
+[INFO] Fetching page 1: https://mdcomputers.in/?route=product/search&search=external+harddrive
+[INFO] Found 20 products on page 1
+==================================================
+Product Name : EK-Loop Connect - External USB Cable (1M)
+Price        : ₹550
+Old Price    : ₹1,299
+Availability : N/A
+Link         : https://mdcomputers.in/product/ek-loop-connect-external-usb-cable
+==================================================
+Product Name : Pioneer 240GB Type-C External SSD
+Price        : ₹4,940
+Old Price    : ₹9,900
+Availability : N/A
+Link         : https://mdcomputers.in/product/pioneer-240gb-external-ssd-aps-xs02-240
+==================================================
+Product Name : Pioneer XS03 External SSD 480GB
+Price        : ₹5,780
+Old Price    : ₹10,500
+Availability : N/A
+Link         : https://mdcomputers.in/product/pioneer-480gb-external-ssd-aps-xs03-480
+==================================================
+Product Name : Western Digital Elements 1TB Portable External Hard Drive
+Price        : ₹8,980
+Old Price    : ₹14,000
+Availability : N/A
+Link         : https://mdcomputers.in/product/wd-elements-1tb-external-hard-drive-wdbhhg0010bbk-eesn
+==================================================
+Product Name : Seagate Expansion 1TB External Hard Drive
+Price        : ₹9,160
+Old Price    : ₹10,000
+Availability : N/A
+Link         : https://mdcomputers.in/product/seagate-expansion-1tb-external-hard-drive-stkm1000400
+==================================================
+Product Name : Western Digital My Passport 1TB External Hard Drive
+Price        : ₹9,199
+Old Price    : ₹12,000
+Availability : N/A
+Link         : https://mdcomputers.in/product/wd-my-passport-1tb-external-hard-drive-wdbyvg0010bbk-wesn
+==================================================
+Product Name : Seagate One Touch 1TB External Hard Drive
+Price        : ₹9,760
+Old Price    : ₹10,000
+Availability : N/A
+Link         : https://mdcomputers.in/product/seagate-one-touch-1tb-external-hard-drive-stky1000400
+==================================================
+Product Name : Kingston Dual Portable USB Type A and Type C 512GB SSD
+Price        : ₹10,499
+Old Price    : ₹22,000
+Availability : N/A
+Link         : https://mdcomputers.in/product/kingston-spsd-512gb-dual-portable-ssd
+==================================================
+Product Name : ADATA HD710 Pro Red 2TB External Hard Drive
+Price        : ₹10,750
+Old Price    : ₹33,999
+Availability : N/A
+Link         : https://mdcomputers.in/product/adata-hd710-pro-2tb-external-hard-drive-ahd710p-2tu31-crd
+==================================================
+Product Name : Western Digital Elements 2TB Portable Hard Drive
+Price        : ₹10,990
+Old Price    : ₹13,000
+Availability : N/A
+Link         : https://mdcomputers.in/product/wd-elements-2tb-external-hard-drive-wdbhdw0020bbk-eesn
+==================================================
+Product Name : Western Digital My Passport 2TB External Hard Drive
+Price        : ₹11,250
+Old Price    : ₹15,000
+Availability : N/A
+Link         : https://mdcomputers.in/product/wd-my-passport-2tb-external-hard-drive-wdbyvg0020bbk-wesn
+==================================================
+Product Name : Seagate Expansion 2TB External Hard Drive
+Price        : ₹11,680
+Old Price    : ₹12,000
+Availability : N/A
+Link         : https://mdcomputers.in/product/seagate-expansion-2tb-external-hard-drive-stkm2000400
+==================================================
+Product Name : Seagate One Touch 2TB Black External Hard Drive
+Price        : ₹11,899
+Old Price    : ₹12,999
+Availability : N/A
+Link         : https://mdcomputers.in/product/seagate-one-touch-2tb-external-hard-drive-stky2000400
+==================================================
+Product Name : Kingston XS1000 Built on Commitment 1TB External SSD
+Price        : ₹13,399
+Old Price    : ₹20,000
+Availability : N/A
+Link         : https://mdcomputers.in/product/kingston-xs1000-1tb-external-ssd-sxs1000-1000ga
+==================================================
+Product Name : Crucial X9 1TB Gen2 External SSD
+Price        : ₹13,599
+Old Price    : ₹15,300
+Availability : N/A
+Link         : https://mdcomputers.in/product/crucial-x9-1tb-ssd-ct1000x9ssd9
+==================================================
+Product Name : SanDisk E30 1TB Portable SSD
+Price        : ₹13,690
+Old Price    : ₹20,800
+Availability : N/A
+Link         : https://mdcomputers.in/product/sandisk-1tb-external-ssd-sdssde30-1t00-g26
+==================================================
+Product Name : Kingston XS2000 USB 3.2 Gen 2 1TB External SSD
+Price        : ₹14,999
+Old Price    : ₹24,000
+Availability : N/A
+Link         : https://mdcomputers.in/product/kingston-xs2000-1tb-ssd-sxs2000-1000g
+==================================================
+Product Name : SanDisk E61 Extreme 1TB Portable SSD
+Price        : ₹15,399
+Old Price    : ₹21,700
+Availability : N/A
+Link         : https://mdcomputers.in/product/sandisk-1tb-external-ssd-sdssde61-1t00-in25
+==================================================
+Product Name : Kingston Dual USB Type A and Type C 1TB Portable SSD
+Price        : ₹15,440
+Old Price    : ₹32,000
+Availability : N/A
+Link         : https://mdcomputers.in/product/kingston-spsd-1tb-dual-portable-ssd
+==================================================
+Product Name : Western Digital My Book 4TB External Hard Drive
+Price        : ₹16,840
+Old Price    : ₹20,000
+Availability : N/A
+Link         : https://mdcomputers.in/product/wd-my-book-4tb-external-hard-drive-wdbbgb0040hbk-nesn
+==================================================
+Total products: 20
